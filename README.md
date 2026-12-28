@@ -3,9 +3,9 @@
   <img src="assets/banner-light.svg" width="100%" alt="Ronald Dimas Yuwandika, with a chart of weekly GitHub contributions over the last year">
 </picture>
 
-### I build developer tools, cloud automation, and AI infrastructure.
+### Cloud Infrastructure Engineer building developer tools, cloud automation, and AI infrastructure.
 
-Software engineer in Indonesia and organizer at GDG Cloud Surabaya. Lately I've been working on MCP servers, agents that can fix production incidents, and tooling that makes database changes less scary.
+Based in Indonesia, and an organizer at GDG Cloud Surabaya. Lately I've been working on MCP servers, agents that can fix production incidents, and tooling that makes database changes less scary.
 
 [X @ronaldyuwandika](https://x.com/ronaldyuwandika) · [GDG Cloud Surabaya](https://github.com/gdgcloudsurabaya) · [Tupora](https://github.com/tupora)
 
