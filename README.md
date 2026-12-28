@@ -32,22 +32,20 @@ My repeatable Zsh development environment.
 
 ## Toolbox
 
-| | |
-| --- | --- |
-| **Languages** | Go, Python, Shell, TypeScript |
-| **Cloud & infra** | Google Cloud, Terraform, Docker, CI/CD |
-| **Observability** | Prometheus, Cloud Monitoring |
-| **AI engineering** | Model Context Protocol, Google ADK, Gemini |
+- **Languages:** Go, Python, Shell, TypeScript
+- **Cloud and infra:** Google Cloud, Terraform, Docker, CI/CD
+- **Observability:** Prometheus, Cloud Monitoring
+- **AI engineering:** Model Context Protocol, Google ADK, Gemini
 
 ## GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="49%" alt="GitHub contributions, active days, longest streak and best day over the last 12 months">
+  <img src="assets/activity-light.svg" width="410" alt="GitHub contributions, active days, longest streak and best day over the last 12 months">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" width="49%" alt="Most used languages in public repositories">
+  <img src="assets/languages-light.svg" width="410" alt="Most used languages in public repositories">
 </picture>
 
 <sub>Cards are drawn from the GitHub API by <a href="scripts/cards.py">a small script</a> in this repo and refreshed daily.</sub>
