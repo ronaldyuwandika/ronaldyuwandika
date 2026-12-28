@@ -26,6 +26,13 @@ I work across backend engineering, cloud infrastructure, and developer experienc
 | [zsh-setup](https://github.com/ronaldyuwandika/zsh-setup) | Shell tooling and configuration for a repeatable Zsh development environment. | Shell, Zsh |
 | [cassandra-workshop-series](https://github.com/ronaldyuwandika/cassandra-workshop-series) | Workshop material and examples for learning Apache Cassandra. | Cassandra, Docker |
 
+## Collaborations
+
+| Project | Role | Description |
+| --- | --- | --- |
+| EventHub · [GDG Cloud Surabaya](https://github.com/gdgcloudsurabaya) | Collaborator | Event management platform for the GDG Cloud Surabaya community. |
+| [Tupora](https://github.com/tupora) | Collaborator | Database tooling: [ghostfleet](https://github.com/tupora/ghostfleet) (schema changes), [tp-archiver](https://github.com/tupora/tp-archiver) (data archiving), and [tp-tuner](https://github.com/tupora/tp-tuner) (configuration tuning). |
+
 ## GitHub Activity
 
 <div align="center">
